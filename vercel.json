@@ -1,0 +1,6 @@
+{
+  "installCommand": "echo \"skip npm; Flutter only\"",
+  "buildCommand": "bash scripts/vercel_build.sh",
+  "outputDirectory": "build/web",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
